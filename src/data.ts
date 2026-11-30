@@ -1,6 +1,6 @@
 export const PROFILE = {
   name: "Mariano Gonzalez Salazar",
-  role: "Senior Frontend Engineer",
+  role: "Senior Software Engineer",
   company: "Claap",
   companyUrl: "https://www.claap.io",
   tagline:
@@ -16,7 +16,7 @@ export const PROFILE = {
 };
 
 export const ABOUT = [
-  `I'm a frontend engineer with 8+ years shipping product across startups and
+  `I'm a software engineer with 8+ years shipping product across startups and
    large companies. Today I work at Claap, building an AI-powered video
    collaboration platform that helps teams stay aligned without more meetings.`,
   `Before that I spent time on the logic engine behind millions of Typeform
@@ -38,7 +38,7 @@ export const EXPERIENCE: ExperienceEntry[] = [
   {
     company: "Claap",
     url: "https://www.claap.io",
-    role: "Senior Frontend Engineer",
+    role: "Senior Software Engineer",
     start: "Jan 2023",
     end: "Present",
     summary: [
